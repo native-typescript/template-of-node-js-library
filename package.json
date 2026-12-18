@@ -7,7 +7,7 @@
 	"bugs": {
 		"url": "https://github.com/native-typescript/template-of-node-js-library/issues"
 	},
-	"description": "",
+	"description": "A template of a Node.js library.",
 	"devDependencies": {
 		"@commitlint/cli": "21.3.0",
 		"@commitlint/types": "21.3.0",
